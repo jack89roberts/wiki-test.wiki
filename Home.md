@@ -4,6 +4,6 @@ Welcome to the wiki-test wiki!
 
 👋 
 
-## Goodbye
+## Goodbye
 
 👋 

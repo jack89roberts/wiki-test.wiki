@@ -1,0 +1,1 @@
+🦶 Footer on all the pages 🦶 

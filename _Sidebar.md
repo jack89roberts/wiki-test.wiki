@@ -7,6 +7,6 @@ This is the wiki!
 - [[Athletes]]
 - [[Scientists]]
 
-TV
+[[TV]]
 - [[News]]
 - [[Weather]]
